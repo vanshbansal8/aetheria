@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study: HELIOS-IX Observatory — AETHERIA Spatial Atelier</title>
+  <meta name="description" content="Full architectural and Three.js WebGL engineering breakdown for the HELIOS-IX Solar Observatory flagship." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-scene="case-study">
+  
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <div class="site-wrapper">
+    <div id="site-header-mount"></div>
+    <main>
+      
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">04 // Flagship Case Study</div>
+        <h1 class="display-xl">HELIOS-IX <span class="accent-text">Pavilion</span></h1>
+        <p class="lead">
+          Translating a 4,200-meter Atacama Desert astronomical sanctuary into a 60 FPS real-time WebGL digital flagship.
+        </p>
+        <div class="telemetry-bar" style="margin-top: 36px;">
+          <div class="telemetry-cell"><div class="telemetry-label">Client</div><div class="telemetry-value">Helios Foundation</div></div>
+          <div class="telemetry-cell"><div class="telemetry-label">Timeline</div><div class="telemetry-value">08 Weeks</div></div>
+          <div class="telemetry-cell"><div class="telemetry-label">Conversion Lift</div><div class="telemetry-value">+218% Inquiries</div></div>
+          <div class="telemetry-cell"><div class="telemetry-label">Frame Budget</div><div class="telemetry-value">16.6ms / 60fps</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid-2" style="gap: 48px;">
+          <div class="reveal">
+            <div class="eyebrow">01 // The Challenge</div>
+            <h2 class="display-md">Making Astrophysics Visceral in a Browser</h2>
+            <p class="card-desc">
+              The Helios Foundation needed a digital flagship capable of attracting institutional patrons, architectural press, and private observatory guests. Traditional photography failed to communicate the scale of the solar dome or the sensation of standing beneath a zero-light-pollution canopy.
+            </p>
+          </div>
+          <div class="reveal">
+            <div class="eyebrow">02 // The Solution</div>
+            <h2 class="display-md">Custom GLSL Fresnel & Orbital Choreography</h2>
+            <p class="card-desc">
+              We engineered a bespoke Three.js scene driven by harmonic vertex displacement and Fresnel rim shading. Scroll depth smoothly orchestrates camera distance and angle, while a 3,600-particle accretion ring anchors the visual identity without blocking editorial typography.
+            </p>
+          </div>
+        </div>
+
+        <div class="glass-card reveal" style="margin-top: 48px;">
+          <span class="card-index">TECHNICAL ARCHITECTURE BREAKDOWN</span>
+          <table class="spec-table">
+            <thead>
+              <tr><th>Layer</th><th>Implementation</th><th>Performance Result</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Geometry & Shaders</td><td>Procedural Three.js TorusKnot & Sphere with custom GLSL</td><td>Zero heavy external 3D model downloads</td></tr>
+              <tr><td>Particle System</td><td>Additive-blended BufferGeometry (3,600 accretion + 1,800 stars)</td><td>Single draw call per system</td></tr>
+              <tr><td>Typography & Grid</td><td>Syne + Space Grotesk + JetBrains Mono Swiss Grid</td><td>CLS &lt; 0.01 across viewports</td></tr>
+              <tr><td>Conversion Architecture</td><td>Direct commission flow & instant brief summary</td><td>3.2x qualified patron submissions</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-top: 48px;">
+          <a href="projects.html" class="btn">← Back to Archive</a>
+          <a href="observatory.html" class="btn btn-primary">Manipulate Live 3D Engine →</a>
+        </div>
+      </div>
+    </section>
+    
+    </main>
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/webgl-engine.js"></script>
+  <script src="js/main.js"></script>
+  
+</body>
+</html>

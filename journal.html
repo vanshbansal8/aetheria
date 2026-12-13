@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transmissions Journal — AETHERIA Spatial Atelier</title>
+  <meta name="description" content="Essays and technical field notes on GLSL shaders, real-time Three.js performance, and cosmological web architecture." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-scene="journal">
+  
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <div class="site-wrapper">
+    <div id="site-header-mount"></div>
+    <main>
+      
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">08 // Transmissions</div>
+        <h1 class="display-xl">Field <span class="accent-text">Notes</span></h1>
+        <p class="lead">
+          Research dispatches on custom shaders, orbital UI choreography, and building digital flagships that sell.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filter-bar" data-filter-group="journal">
+          <button class="filter-btn active" data-filter="all">All Dispatches</button>
+          <button class="filter-btn" data-filter="shaders">GLSL & WebGL</button>
+          <button class="filter-btn" data-filter="design">Spatial Design</button>
+          <button class="filter-btn" data-filter="business">Strategy</button>
+        </div>
+
+        <div class="grid-3" data-filter-target="journal">
+          <article class="glass-card reveal" data-category="shaders">
+            <span class="card-index">DEC 2026 // SHADERS</span>
+            <h3 class="card-title">Fresnel Rim Lighting for Dark-Luxury Interfaces</h3>
+            <p class="card-desc">How a five-line dot-product Fresnel calculation in GLSL replaces heavy PBR environment maps while keeping frame times under 4ms.</p>
+            <a href="observatory.html" class="btn">Inspect Live Shader →</a>
+          </article>
+
+          <article class="glass-card reveal" data-category="design">
+            <span class="card-index">NOV 2026 // SPATIAL DESIGN</span>
+            <h3 class="card-title">Why Brutalist Grids Need Kinetic Motion</h3>
+            <p class="card-desc">Swiss typographic discipline creates trust; real-time inertia and parallax create wonder. Balancing both is the secret to Awwwards-level UX.</p>
+            <a href="studio.html" class="btn">Read Philosophy →</a>
+          </article>
+
+          <article class="glass-card reveal" data-category="business">
+            <span class="card-index">OCT 2026 // STRATEGY</span>
+            <h3 class="card-title">Packaging Real-Time 3D Websites for High-Ticket Clients</h3>
+            <p class="card-desc">How to position custom WebGL engineering not as decoration, but as a measurable brand authority multiplier that commands premium retainers.</p>
+            <a href="pricing.html" class="btn">View Tier Strategy →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    </main>
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/webgl-engine.js"></script>
+  <script src="js/main.js"></script>
+  
+</body>
+</html>

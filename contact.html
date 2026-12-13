@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Initiate Transmission — AETHERIA Spatial Atelier</title>
+  <meta name="description" content="Start a commission with AETHERIA or connect directly with creator Vansh Bansal (@vanshbansal_08) for bespoke WebGL websites." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-scene="contact">
+  
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <div class="site-wrapper">
+    <div id="site-header-mount"></div>
+    <main>
+      
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">09 // Contact</div>
+        <h1 class="display-xl">Initiate <span class="accent-text">Transmission</span></h1>
+        <p class="lead">
+          Configure your project brief below or connect directly with the creator on Instagram to commission a bespoke website.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid-2" style="gap: 48px; align-items: start;">
+          <form class="glass-card reveal" id="briefForm">
+            <span class="card-index">PROJECT BRIEF BUILDER</span>
+            <div class="form-grid" style="margin-bottom: 20px;">
+              <div class="field">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Alex Mercer" required />
+              </div>
+              <div class="field">
+                <label for="email">Work Email</label>
+                <input type="email" id="email" name="email" placeholder="alex@studio.com" required />
+              </div>
+            </div>
+            <div class="form-grid" style="margin-bottom: 20px;">
+              <div class="field">
+                <label for="tier">Commission Tier</label>
+                <select id="tier" name="tier">
+                  <option>Tier 01 — Interactive Landing Flagship</option>
+                  <option selected>Tier 02 — Complete 12-Page Awwwards Flagship</option>
+                  <option>Tier 03 — Enterprise Spatial System</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="timeline">Target Launch</label>
+                <select id="timeline" name="timeline">
+                  <option>2–4 Weeks (Sprint)</option>
+                  <option selected>4–8 Weeks (Standard)</option>
+                  <option>Flexible / Exploratory</option>
+                </select>
+              </div>
+            </div>
+            <div class="field" style="margin-bottom: 24px;">
+              <label for="notes">Project Vision & Goals</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your brand, industry, and desired 3D experience..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Generate Project Brief →</button>
+            <div id="briefOutput" style="display: none; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-subtle);"></div>
+          </form>
+
+          <div class="reveal" style="display: flex; flex-direction: column; gap: 24px;">
+            <div class="glass-card">
+              <span class="card-index">DIRECT CREATOR CHANNEL</span>
+              <h3 class="card-title">Follow & Connect with Vansh Bansal</h3>
+              <p class="card-desc">
+                Built as a flagship showcase for the <strong>WEBVERSE</strong> portfolio. Follow the creator on Instagram for live WebGL builds, breakdowns, and direct bookings.
+              </p>
+              <a href="https://www.instagram.com/vanshbansal_08/" target="_blank" rel="noopener noreferrer" class="btn btn-creator">
+                Follow the Creator (@vanshbansal_08) ↗
+              </a>
+            </div>
+            <div class="glass-card">
+              <span class="card-index">ATELIER COORDINATES</span>
+              <p class="card-desc" style="margin-bottom: 8px;"><strong>Studio Relay:</strong> Karnal, Haryana, India — Serving Global Clients</p>
+              <p class="card-desc" style="margin-bottom: 0;"><strong>Availability:</strong> Q1 / Q2 2027 Commission Slots Open</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    </main>
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/webgl-engine.js"></script>
+  <script src="js/main.js"></script>
+  
+<script>
+  (function () {
+    const form = document.getElementById('briefForm');
+    const output = document.getElementById('briefOutput');
+    if (!form || !output) return;
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      const name = data.get('name');
+      const email = data.get('email');
+      const tier = data.get('tier');
+      const timeline = data.get('timeline');
+      const notes = data.get('notes');
+
+      const summary = `AETHERIA TRANSMISSION BRIEF\nName: ${name}\nEmail: ${email}\nTier: ${tier}\nTimeline: ${timeline}\nVision: ${notes}`;
+      output.style.display = 'block';
+      output.innerHTML = `
+        <div class="telemetry-label" style="color: var(--accent-gold);">Transmission Ready</div>
+        <pre style="white-space: pre-wrap; font-family: var(--font-mono); font-size: 0.82rem; color: var(--text-secondary); margin: 12px 0 18px;">${summary}</pre>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+          <button type="button" class="btn btn-primary" id="copyBriefBtn">Copy Brief to Clipboard</button>
+          <a href="https://www.instagram.com/vanshbansal_08/" target="_blank" rel="noopener noreferrer" class="btn btn-creator">DM Creator on Instagram ↗</a>
+        </div>
+      `;
+      document.getElementById('copyBriefBtn').addEventListener('click', () => {
+        navigator.clipboard.writeText(summary).then(() => {
+          document.getElementById('copyBriefBtn').textContent = 'Copied ✓';
+        });
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>

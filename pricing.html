@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commissions & Licensing — AETHERIA Spatial Atelier</title>
+  <meta name="description" content="Transparent pricing tiers for custom Three.js WebGL flagships, multi-page studio websites, and enterprise spatial systems." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-scene="pricing">
+  
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <div class="site-wrapper">
+    <div id="site-header-mount"></div>
+    <main>
+      
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">07 // Commissions</div>
+        <h1 class="display-xl">Investment <span class="accent-text">Tiers</span></h1>
+        <p class="lead">
+          Clear, milestone-driven pricing for founders, agencies, and brands commissioning award-grade web architecture.
+        </p>
+        <div class="filter-bar" style="margin-top: 28px; margin-bottom: 0;">
+          <button class="filter-btn active" data-currency="usd">USD ($)</button>
+          <button class="filter-btn" data-currency="inr">INR (₹)</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="grid-3">
+          <article class="glass-card reveal">
+            <span class="card-index">TIER 01 // LAUNCHPAD</span>
+            <h3 class="card-title">Interactive Landing Flagship</h3>
+            <div class="display-md" style="color: var(--accent-gold); margin: 16px 0;" data-usd="$2,400" data-inr="₹45,000">$2,400</div>
+            <p class="card-desc">Ideal for product launches, personal brands, and high-converting studio showcases.</p>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; color: var(--text-secondary); margin-bottom: 28px; font-size: 0.92rem;">
+              <li>✓ Up to 5 bespoke pages + Legal suite</li>
+              <li>✓ Custom Three.js real-time hero scene</li>
+              <li>✓ Responsive mobile & tablet engineering</li>
+              <li>✓ Direct GitHub / Vercel deployment</li>
+            </ul>
+            <a href="contact.html" class="btn" style="width: 100%;">Select Launchpad →</a>
+          </article>
+
+          <article class="glass-card reveal" style="border-color: rgba(217, 164, 65, 0.65);">
+            <span class="card-index">TIER 02 // MOST POPULAR</span>
+            <h3 class="card-title">Complete Awwwards Flagship</h3>
+            <div class="display-md" style="color: var(--accent-gold); margin: 16px 0;" data-usd="$5,800" data-inr="₹1,15,000">$5,800</div>
+            <p class="card-desc">Our signature 10–15 page architectural web experience with custom GLSL shaders.</p>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; color: var(--text-secondary); margin-bottom: 28px; font-size: 0.92rem;">
+              <li>✓ 10–15 fully interlinked bespoke pages</li>
+              <li>✓ Page-reactive Three.js + GLSL shader engine</li>
+              <li>✓ Interactive 3D Lab / Case study architecture</li>
+              <li>✓ Custom SVG logo, SEO & compliance pages</li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary" style="width: 100%;">Commission Flagship →</a>
+          </article>
+
+          <article class="glass-card reveal">
+            <span class="card-index">TIER 03 // ENTERPRISE</span>
+            <h3 class="card-title">Bespoke Spatial System</h3>
+            <div class="display-md" style="color: var(--accent-gold); margin: 16px 0;" data-usd="$12,000+" data-inr="₹2,50,000+">$12,000+</div>
+            <p class="card-desc">For deep-tech enterprises, luxury hospitality groups, and custom web applications.</p>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 10px; color: var(--text-secondary); margin-bottom: 28px; font-size: 0.92rem;">
+              <li>✓ Unlimited custom pages & CMS / API integration</li>
+              <li>✓ Bespoke 3D product configurators & shaders</li>
+              <li>✓ Dedicated creative & engineering sprint</li>
+              <li>✓ Priority post-launch SLA & analytics</li>
+            </ul>
+            <a href="contact.html" class="btn" style="width: 100%;">Request Proposal →</a>
+          </article>
+        </div>
+
+        <div style="margin-top: 72px; max-width: 820px;" class="reveal">
+          <div class="eyebrow">Frequently Asked</div>
+          <h2 class="display-md" style="margin-bottom: 24px;">Commission Protocol</h2>
+          <div class="accordion-item open">
+            <button class="accordion-trigger"><span>Do I receive 100% ownership of the source code?</span><span>−</span></button>
+            <div class="accordion-body">Yes. Upon final milestone sign-off, you receive the complete GitHub repository, custom shader source, SVG assets, and full commercial rights.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger"><span>Will the Three.js WebGL engine slow down mobile devices?</span><span>+</span></button>
+            <div class="accordion-body">No. Our engine caps pixel ratio, uses single-draw-call BufferGeometry particles, and avoids heavy external 3D asset downloads so mobile devices stay fluid.</div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger"><span>Can this architecture be customized for any industry?</span><span>+</span></button>
+            <div class="accordion-body">Absolutely. The modular CSS variable system and shared JS navigation allow rapid rebranding for AI startups, architecture studios, fitness flagships, or luxury retail.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    </main>
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/webgl-engine.js"></script>
+  <script src="js/main.js"></script>
+  
+<script>
+  (function () {
+    const toggleBtns = document.querySelectorAll('[data-currency]');
+    const prices = document.querySelectorAll('[data-usd]');
+    toggleBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        toggleBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const cur = btn.getAttribute('data-currency');
+        prices.forEach(el => {
+          el.textContent = el.getAttribute('data-' + cur);
+        });
+      });
+    });
+  })();
+</script>
+
+</body>
+</html>

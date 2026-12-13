@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selected Works Archive — AETHERIA Spatial Atelier</title>
+  <meta name="description" content="Explore AETHERIA's filterable portfolio of real-time Three.js flagships, orbital architecture, and spatial brand systems." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-scene="projects">
+  
+  <canvas id="webgl-canvas" aria-hidden="true"></canvas>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <div class="site-wrapper">
+    <div id="site-header-mount"></div>
+    <main>
+      
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow">03 // Selected Works</div>
+        <h1 class="display-xl">Digital <span class="accent-text">Monoliths</span></h1>
+        <p class="lead">
+          Six flagship commissions spanning astrophysics observatories, acoustic hardware, luxury horology, and spatial AI platforms.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="filter-bar" data-filter-group="projects">
+          <button class="filter-btn active" data-filter="all">All Works [06]</button>
+          <button class="filter-btn" data-filter="architecture">Architecture</button>
+          <button class="filter-btn" data-filter="webgl">Real-Time WebGL</button>
+          <button class="filter-btn" data-filter="luxury">Luxury & Hardware</button>
+        </div>
+
+        <div class="grid-2" data-filter-target="projects">
+          <article class="glass-card reveal" data-category="architecture">
+            <div class="project-visual vis-helios"><span class="tag" style="background: rgba(5,6,8,0.8);">Featured</span></div>
+            <span class="card-index">01 // ARCHITECTURE & WEBGL</span>
+            <h3 class="card-title">HELIOS-IX Solar Observatory</h3>
+            <p class="card-desc">Atacama desert pavilion paired with a real-time Three.js gravitational accretion simulator and architectural booking platform.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+              <div class="tag-row"><span class="tag">Three.js</span><span class="tag">GLSL</span></div>
+              <a href="case-study.html" class="btn">Case Study →</a>
+            </div>
+          </article>
+
+          <article class="glass-card reveal" data-category="luxury">
+            <div class="project-visual vis-kinetik"><span class="tag" style="background: rgba(5,6,8,0.8);">Audio Hardware</span></div>
+            <span class="card-index">02 // LUXURY HARDWARE</span>
+            <h3 class="card-title">KINETIK-04 Analog Synth</h3>
+            <p class="card-desc">Interactive spatial synthesizer flagship with real-time harmonic waveform shaders and bespoke collector pre-order flow.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+              <div class="tag-row"><span class="tag">Audio Reactive</span><span class="tag">Flagship</span></div>
+              <a href="case-study.html" class="btn">Inspect →</a>
+            </div>
+          </article>
+
+          <article class="glass-card reveal" data-category="webgl">
+            <div class="project-visual vis-aether"><span class="tag" style="background: rgba(5,6,8,0.8);">Deep-Tech AI</span></div>
+            <span class="card-index">03 // REAL-TIME WEBGL</span>
+            <h3 class="card-title">NEXUS-Q Quantum Compute</h3>
+            <p class="card-desc">Live 3D qubit lattice visualization engineered for a Series B quantum computing laboratory in Munich.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+              <div class="tag-row"><span class="tag">Particle Mesh</span><span class="tag">Enterprise</span></div>
+              <a href="observatory.html" class="btn">Live Lab →</a>
+            </div>
+          </article>
+
+          <article class="glass-card reveal" data-category="luxury">
+            <div class="project-visual vis-monolith"><span class="tag" style="background: rgba(5,6,8,0.8);">Horology</span></div>
+            <span class="card-index">04 // SWISS HOROLOGY</span>
+            <h3 class="card-title">CHRONOS-01 Orbital Tourbillon</h3>
+            <p class="card-desc">Editorial dark-luxury maison website celebrating mechanical celestial complications with micro-kinetic typography.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+              <div class="tag-row"><span class="tag">Editorial</span><span class="tag">Luxury</span></div>
+              <a href="contact.html" class="btn">Commission Similar →</a>
+            </div>
+          </article>
+
+          <article class="glass-card reveal" data-category="architecture">
+            <div class="project-visual vis-monolith"><span class="tag" style="background: rgba(5,6,8,0.8);">Hospitality</span></div>
+            <span class="card-index">05 // SPATIAL ARCHITECTURE</span>
+            <h3 class="card-title">NOCTURNE Arctic Retreat</h3>
+            <p class="card-desc">Brutalist glass-and-basalt sanctuary in Svalbard featuring atmospheric aurora shaders and private charter scheduling.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+              <div class="tag-row"><span class="tag">Spatial UI</span><span class="tag">Booking</span></div>
+              <a href="contact.html" class="btn">Inquire →</a>
+            </div>
+          </article>
+
+          <article class="glass-card reveal" data-category="webgl">
+            <div class="project-visual vis-helios"><span class="tag" style="background: rgba(5,6,8,0.8);">Aerospace</span></div>
+            <span class="card-index">06 // AEROSPACE TELEMETRY</span>
+            <h3 class="card-title">VANGUARD Low-Orbit Relay</h3>
+            <p class="card-desc">Mission-control web interface and investor showcase visualizing 120+ low-Earth satellite trajectories in real time.</p>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 20px;">
+              <div class="tag-row"><span class="tag">Three.js</span><span class="tag">Telemetry</span></div>
+              <a href="observatory.html" class="btn">Test Engine →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    </main>
+    <div id="site-footer-mount"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/webgl-engine.js"></script>
+  <script src="js/main.js"></script>
+  
+</body>
+</html>
